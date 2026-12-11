@@ -150,20 +150,21 @@ footer{padding:1.5rem;text-align:center;font-size:.9rem;color:var(--muted)}
     <div class="sight-grid">
       <div class="map">
         <svg id="map" viewBox="0 0 300 400" aria-label="Map of Maine. Click to place a pin.">
-          <polygon class="land" points="150,10 205,40 220,90 245,130 262,172 235,200 225,235 190,265 150,300 105,330 80,310 60,250 70,150 90,80 120,30"/>
-          <text x="196" y="296" font-family="Special Elite, monospace" font-size="13" fill="#1b2a41">Rockwell</text>
-          <circle cx="188" cy="288" r="4" fill="#1b2a41"/>
+          <!-- Path String created via Node script using us-atlas package -->
+          <path class="land" d="M190.5,292.8L193.7,292.2L192.1,294.8ZM182.5,295.7L184.1,289.5L185.4,292.1L189.7,296.1L186.4,299.5L185.2,297ZM180.7,279.7L181.3,276.6L183.8,281.9ZM161.3,289.2L164.5,289L165.1,292.1ZM156.9,322.4L158.7,319.6L158.9,325.2ZM154.9,299.9L156.7,296.9L162.2,293.5L164.7,297.2L162.7,297.8L165.8,303.6L163.4,306.5L159.4,307.5L156.7,305.7L157.8,303.8L157.1,300.1ZM153.5,287.9L156.4,282.8L156.9,278L158.9,276.2L160.2,278.1L158.2,280.7L158.4,283.4L156.7,288.6L154.4,290.8ZM43.6,390L35.8,383.8L35.9,378.7L37.4,375.6L28.3,365.8L26.4,361.8L28.3,354.4L27.5,353.6L29,347.1L27.7,345.3L27.1,322L27.3,315.4L26.4,251.3L24.5,194.9L29.2,193.9L29.2,191.5L34.6,194.7L34.3,197.5L35.8,200.7L38.2,201.9L41.2,195.6L41.7,189.3L40.5,187.1L43.1,184.5L44.9,184.8L47.4,188.1L52,188.9L52.3,186L47.2,179.7L47,177.3L52,169.5L55,167.5L57.5,164.4L59.2,164.5L62.5,161.5L67.8,158.7L65.9,153.4L70.6,148.6L75.6,145.3L76.7,141.2L75.3,139.1L72.2,139L72.3,134.1L74.5,131.3L72.8,130.3L76.1,126.5L77.2,123.1L74.1,119.8L77.6,111.3L79.4,110L79.2,107.2L82.9,104.9L85.9,100.5L88.3,100L92.3,75.9L138.3,10L141,10.2L146.7,13.1L149,12.8L148.4,17.1L148.6,27.6L149.4,28.9L157.2,34.4L162.5,31.1L168,28.9L173.9,28.7L176.2,24.8L182.6,24L187.8,24.8L187.8,20.2L191.2,18.5L196.4,18.9L201.3,21.5L202.2,23.9L209.2,28.9L216.9,38.6L216.9,39.7L222.9,43.4L223.5,84L225,135.5L224.8,140.8L226.8,143L223.6,146L226.7,151.1L223.5,153.7L223.9,163.8L228.9,165.1L229.5,163.6L231.7,167.8L235.9,169.8L242.5,171.4L245.5,169.9L247.3,174.5L247.6,178.7L244.8,178.1L242.4,179.8L244,184.8L247.6,189.5L245.7,194.9L243.6,198L248.8,206.6L248.8,208.3L252.8,211.2L255.7,209L255.8,205.6L259.8,207.7L264,207.9L266.9,212L268.3,215.7L266.6,216.8L268.8,219.1L271.6,226.4L275,229.1L275.5,237.9L272.9,241.7L270.7,241.6L269.9,244L263,252.5L257.7,254.5L258.6,256.1L255.3,256.8L256.6,253.6L255.6,247.3L249.7,249.7L252.4,254L249.8,257.2L247.4,256.3L244.6,260.7L241.7,259.4L239.5,260.3L239.9,262.9L243.5,265.8L238.7,270.1L235.8,266.8L234.4,262.5L231.5,263.3L230.9,266.2L229.1,266L227.5,261.6L226,266.2L224.1,267.3L222.4,272.8L220.8,271.5L219.5,275L218.6,271.9L214.2,275.8L213,273.8L210.5,280.7L206.9,277.8L206.8,275.1L204.6,276.7L202.2,276.1L202.7,281L199.2,286.3L201.6,288.7L193.9,290L188.7,287.6L185.1,279.7L186.4,277.5L191.3,275.5L189.3,272.2L186.4,274.8L186.8,271.5L184.6,271.7L184.9,276.8L183.8,276.8L183.7,272.1L178.4,276.2L179.5,278.8L178.2,282.1L181.4,287L180.7,290.4L175.6,296.1L177.6,296.9L175,299.3L177.5,303.4L176.4,308.5L172.8,309.3L172.1,303L173.4,302.7L172.7,298.6L168.9,295.3L168,290.5L171.4,286.7L167.1,283.7L168.4,281.8L166.2,281.1L162.2,282.6L162.4,274.2L164.9,270.9L165.1,267.2L163.5,266.2L162,269.6L158.9,272.6L156.4,270.1L154.9,272.5L151.5,272.8L154.7,278.9L154,282.4L151.3,284.1L149.1,289.4L148.2,294.8L145.3,300.6L149.5,302.8L146.6,304.9L148.9,309.1L146.6,312L140.6,311.6L137.7,317L134.3,317.1L133.8,321.4L131.4,322L131.4,318.2L133,315.4L131,314.3L130.3,316.5L127.6,317.5L128.7,312.7L124.7,313.3L124.9,317.2L121.3,319.9L120.2,323.6L117.5,319.8L117,323.3L113.6,325.7L111,323.7L110.2,328.6L107.4,324.8L104.4,331.6L99.2,333.6L98.1,335L97,328.8L93.4,328.4L90,331.5L88.8,334.3L84.4,334L82.7,337.6L78.2,337.2L75.9,340.9L75.2,344.6L76.3,346.7L74.5,349.1L71.6,346.9L66.6,349.1L64.5,352.5L65.8,357.5L63.9,360.7L61.6,361.8L62.3,364.2L59.1,366L55.9,365.6L53.6,367.4L51,374.7L52.1,376.1L48.8,382L49,383.6L45.7,389.1Z"/>
+          <circle cx="146.5" cy="294.1" r="4" fill="#1b2a41"/>
+          <text x="152" y="336" font-family="Special Elite, monospace" font-size="13" fill="#1b2a41">Rockwell</text>
           <g id="pins"></g>
         </svg>
       </div>
       <div>
         <div class="pinstate" id="pinstate">No location selected. Click the map.</div>
         <form id="sightform">
-          <label for="who">Your name</label>
+          <label for="who">Enter your name</label>
           <input type="text" id="who" required maxlength="40">
           <label for="what">What did you see?</label>
           <textarea id="what" required maxlength="200"></textarea>
-          <p style="margin-top:1rem"><button class="btn" type="submit">File sighting</button></p>
+          <p style="margin-top:1rem"><button class="btn" type="submit">Submit sighting</button></p>
         </form>
         <div class="confirm" id="sightconfirm" role="status">Sighting filed. The Rockwell office thanks you, and asks that you do not approach it.</div>
         <ul id="log"></ul>
@@ -174,13 +175,13 @@ footer{padding:1.5rem;text-align:center;font-size:.9rem;color:var(--muted)}
 
 <section class="section scrap" id="scrapbook">
   <div class="wrap">
-    <h2>Hogarth’s scrapbook</h2>
-    <p>One kid, one secret. Tap a page to read what he wrote down.</p>
+    <h2>Hogarth’s Journal</h2>
+    <p>Psst. Don't tell anyone you read this, they're still looking for him.</p>
     <div class="notes">
-      <button class="note" aria-expanded="false"><span class="title">What does he eat?</span><span class="more">Everything made of metal. Mom’s car keys, a tractor, most of Dean’s junkyard. He doesn’t know when to stop.</span><span class="tap">Tap to open</span></button>
-      <button class="note" aria-expanded="false"><span class="title">Rules for hiding a giant</span><span class="more">Stay out of town. Nobody looks up. If someone does, he is a very large statue.</span><span class="tap">Tap to open</span></button>
+      <button class="note" aria-expanded="false"><span class="title">What does he eat?</span><span class="more">Everything made of metal. Mom’s car keys, a tractor, most of Dean’s junkyard. Even his 'art'</span><span class="tap">Tap to open</span></button>
+      <button class="note" aria-expanded="false"><span class="title">Where is he now?</span><span class="more">I can't tell you that here, but if you see him, please don't tell anyone</span><span class="tap">Tap to open</span></button>
       <button class="note" aria-expanded="false"><span class="title">He asked me a question</span><span class="more">He wanted to know what he is. I said you get to decide that. I think he’s still deciding.</span><span class="tap">Tap to open</span></button>
-      <button class="note" aria-expanded="false"><span class="title">Things the grown-ups won’t say</span><span class="more">Everyone is scared of the same thing. Nobody is asking if it’s scared back.</span><span class="tap">Tap to open</span></button>
+      <button class="note" aria-expanded="false"><span class="title">Who NOT to Trust</span><span class="more">Do NOT trust Kent, or any man in a trench coat and fedora.</span><span class="tap">Tap to open</span></button>
     </div>
   </div>
 </section>
